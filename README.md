@@ -140,6 +140,3 @@ pip install -r requirements.txt
 └── README.md
 ```
 
-## Use of AI
-
-Code was developed and validated with Claude as a coding and learning assistant. I directed the analysis questions, validated outputs, and studied each step.
