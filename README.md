@@ -120,8 +120,8 @@ Reviewing the riskiest 20% of complaints catches **35% of all disputes at 41% pr
 ## How to run
 
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/madhurimasarkar007/cfpb-complaint-dispute-prediction
+cd cfpb-complaint-dispute-prediction
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 ```
